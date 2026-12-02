@@ -1,6 +1,6 @@
 # AI-Use Disclosure (Draft): Things Merchant Onboarding
 
-ESTM 60244 · Michael Tiernan · Prototype Revision, November 2026
+ESTM 60244 · Michael Tiernan · Prototype Revision, November 2026 · Updated for the Final Project, December 2026
 
 This builds on the AI-use record in my Project Problem Framing document.
 
@@ -20,6 +20,7 @@ Using AI to write code is separate from the product's own AI feature (menu readi
 - **Testing:** Claude ran the test cases against both the old and new versions in an automated browser and took the screenshots in `docs/screenshots/`. I ran all seven cases myself on the live Replit site, then asked Claude to re-run them in my Chrome browser as a double check. Both runs matched `revision.md`.
 - **Deployment help:** My first paste of the new code into Replit hit a package-install error, which Replit Agent fixed, but the project was left on the older version of `App.tsx`. Claude found this by checking the live site and the Replit preview, put the new file into the Replit editor (checked to be identical: same 352 lines, 0 errors), and confirmed the paste feature worked in the preview. I republished the site myself.
 - **Writing:** Claude drafted `revision.md`, this disclosure, the README update and my demo speaking notes. I edited them to match what I actually decided and saw.
+- **Final project (December 2026):** Claude helped with the final PRD (`prd-final`) and the implementation and ethics write-up (`implementation-ethics`). Working from my existing repo documents, it drafted prompts, built the tables, formatted both as Word documents, and made the flow diagram in the PRD.
 
 ## Representative prompts
 
