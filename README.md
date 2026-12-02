@@ -19,7 +19,8 @@ The prototype, tests, feedback response and AI-use disclosure below are the chec
 
 ## Demo Video
 
-- **Narrated walkthrough:** [Watch on Loom](https://www.loom.com/share/787c784ae8274503ae63c3af12bec129). The link is public, so no sign-in is needed.
+- **Narrated walkthrough:** [Watch on Google Drive](https://drive.google.com/file/d/1qfSK-Wt8L5mKoLccfVdkB8nuZ78RgkQR/view?usp=drive_link). Access is granted to Emelia Hughes and Samuel Huang.
+- **Same video on Loom:** [Watch on Loom](https://www.loom.com/share/787c784ae8274503ae63c3af12bec129). The link is public, so no sign-in is needed.
 
 ## How to open the prototype
 
