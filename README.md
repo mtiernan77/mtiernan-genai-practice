@@ -8,6 +8,15 @@ ESTM 60244 · Project Prototype Revision · Michael Tiernan
 
 ---
 
+## Final Project documents
+
+- **Final PRD:** [prd-final.pdf](prd-final.pdf)
+- **Implementation and ethics write-up:** [implementation-ethics.pdf](implementation-ethics.pdf)
+
+The prototype, tests, feedback response and AI-use disclosure below are the checkpoint versions, unchanged except for an update to the [AI-use disclosure](ai-use-disclosure.md).
+
+---
+
 ## Demo Video
 
 The demo is in two parts. My recording software would not save a single video with both my narration and my screen, so I've provided both recordings:
